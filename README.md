@@ -2,6 +2,21 @@
 
 An unofficial, open-source desktop desk toy for Codex users. Click or press **Space** on the canvas to flick a cartoon whip at a terminal icon. **Copy nudge** copies a short message in Vietnamese or English; paste and send it yourself if useful. This tool cannot speed up Codex or control any Codex session.
 
+## Install with pip
+
+Requires **Python 3.10+ with Tk** and **Git** on PATH. This project is not on PyPI; install from this repository.
+
+Windows PowerShell:
+
+```powershell
+py -m pip install "git+https://github.com/nguyenvantuanhwork-art/codex-whip.git"
+codex-whip
+```
+
+Linux/macOS: use `python3 -m pip` instead of `py -m pip`. If the command is not on PATH, run `py -m codex_whip` on Windows or `python3 -m codex_whip` elsewhere. If pip reports an externally managed environment, use a virtual environment instead of modifying the system Python. Check Tk with `py -m tkinter` or `python3 -m tkinter`; Tk is part of the Python installation, not a pip dependency.
+
+Use the same install command with `--upgrade` to update. To remove it, run `py -m pip uninstall codex-whip` or `python3 -m pip uninstall codex-whip`.
+
 ## Run from source
 
 Requires **Python 3.10+ with Tk**. No pip packages. On Windows, open a terminal in this folder:

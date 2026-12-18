@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-whip"
+version = "0.1.0"
+description = "Unofficial desktop desk toy for Codex"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/nguyenvantuanhwork-art/codex-whip"
+Issues = "https://github.com/nguyenvantuanhwork-art/codex-whip/issues"
+
+[project.scripts]
+codex-whip = "codex_whip:main"
+
+[tool.setuptools]
+py-modules = ["codex_whip"]
